@@ -1,52 +1,61 @@
 <h1 align="center">Hi, 👋 Welcome to my profile! I'm Igor De Araujo Lima</h1>
 
-- 📍 Born and raised in Brazil, living in Canada since 2018 and now a proud Canadian citizen.
+- Cloud & DevOps Engineer with 17+ years in IT, specializing in building scalable, secure, and production-grade cloud platforms across multi-cloud environments.
 
-- 🏢 Currently working as Engineer Specialist at Canada Life.
+- 📍 Based in Canada (originally from Brazil 🇧🇷)
+
+- 🏢 Engineer Specialist at Canada Life
+
+- ☁️ Azure | AWS | GCP | Oracle Cloud
   
-- 🌱 Graduated in **Cloud Computing and Application at Metro College of Technology, Toronto/ON**
+- 📧 girobh@gmail.com
 
-- 📑 9x Oracle Cloud Certified | Microsoft Azure Certified
+- 🔗 https://linkedin.com/in/girobh
 
-- 📧 How to reach me **girobh@gmail.com**
+- 📝 https://medium.com/@girobh
 
-- 🖥️ Connect with me: **https://linkedin.com/in/girobh**
+<h1>🚀 About Me</h1>
 
-- 👨‍💻 All of my projects are available at **https://medium.com/@girobh**
+- I design and automate cloud infrastructure at scale.
 
-- Senior Cloud DevOps Engineer with 17+ years in IT and over 6 years designing and automating multi-cloud infrastructure using Terraform, Kubernetes, Docker, and CI/CD tools such as Azure DevOps, GitHub Actions, and GitLab. Proficient across Azure, AWS, GCP, and Oracle Cloud, with hands-on experience in infrastructure-as-code, cloud-native monitoring (CloudWatch, Azure Monitor, Stackdriver), and full-stack development with React, Node.js, TypeScript, and Python.
+- Over the past 6+ years, I’ve focused on DevOps and cloud engineering—building and operating platforms using Terraform, Kubernetes, Docker, and modern CI/CD pipelines (Azure DevOps, GitHub Actions, GitLab).
 
-- I specialize in building scalable, secure, and high-availability cloud platforms, leading projects that reduced deployment time by 50%, cut onboarding processes from hours to minutes, and optimized cost and performance in high-load environments. I've developed mission-critical systems like onboarding dashboards, backup platforms, and web apps for 1,000+ users — all built for performance, automation, and resilience.
+- My work sits at the intersection of infrastructure, automation, and software engineering. I’m comfortable moving from low-level system design all the way up to building full-stack applications when needed.
 
-- Known for thriving in agile, fast-paced, and collaborative settings with cross-functional teams across multiple time zones. I bring a rare blend of infrastructure mastery, coding fluency, and a product mindset — positioning me as a high-impact engineer who bridges DevOps, development, and business goals.
+- I’ve led initiatives that reduced deployment time by 50%, automated onboarding workflows from hours to minutes, and improved system reliability and cost efficiency in high-load environments.
 
-<h1>Skills and Expertise:</h1>
+<h1>🧠 What I Do Best</h1>
 
-* **Cloud Platforms:** Microsoft Azure, Google Cloud Platform (GCP), Amazon Web Services (AWS) and Oracle Cloud Infrastructure (OCI).
+- I focus on solving real infrastructure problems in a clean, scalable way.
 
-* **DevOps Tools:** Docker, Kubernetes, Terraform, Ansible, Bash, Python, AWS CloudFormation.
+- That usually means designing cloud architectures, implementing infrastructure-as-code, and building automation that removes manual work from operations. I also care a lot about observability, reliability, and making systems easier to operate over time.
 
-* **Web Designer:** React.js, HTML5, CSS3, JavaScript, TypeScript.
+- I’m particularly strong in environments where things are growing fast and need structure, automation, and better engineering practices.
 
-* **Technical Support:** Windows, Linux, Mac OS, hardware/software troubleshooting, network connectivity.
+<h1>🛠️ Tech Stack</h1>
 
-* **Project Management:** IT infrastructure upgrades, system migrations, security protocols, disaster recovery planning.
+- Cloud Platforms
+Azure, AWS, GCP, Oracle Cloud (OCI)
 
-* **Customer Service:** High-level problem solving, end-user training, customer satisfaction improvement
+- DevOps & Infrastructure
+Terraform, Kubernetes, Docker, Ansible, CloudFormation
 
-<h1>Achievements:</h1>
+- CI/CD & Automation
+Azure DevOps, GitHub Actions, GitLab CI, Bash, Python
 
-* Successfully maintained a large-scale IT infrastructure with over 250 devices and 10+ servers.
+- Monitoring & Observability
+Azure Monitor, CloudWatch, Stackdriver, Prometheus, Grafana
 
-* Reduced IT support tickets by 30% and increased user satisfaction by 20% through process improvements.
+- Development
+React, Node.js, TypeScript, Python
 
-* Achieved a 27% reduction in cybersecurity incidents with newly implemented protocols.
+<h1>📈 Impact</h1>
 
-* Delivered efficient cloud-based solutions and seamless migrations to modern cloud platforms.
+- Throughout my career, I’ve consistently focused on improving systems, not just maintaining them.
 
-My extensive background in cloud infrastructure and IT support, combined with a continuous drive to improve systems and processes, positions me as a valuable asset to any organization seeking robust and innovative IT solutions. Let's connect and explore how my expertise can contribute to your success!
+- I’ve supported environments with thousands of users, built internal platforms and dashboards, and helped teams move from manual processes to automated, reliable workflows.
 
-- Please feel free to connect with me on LinkedIn to explore opportunities and discuss how I can contribute to your organization's success.
+- My background in both infrastructure and development allows me to bridge the gap between DevOps and product engineering—bringing a more complete, end-to-end perspective.
 
 <h1 align="center">Skills</h1>
 
