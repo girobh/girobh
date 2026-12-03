@@ -30,7 +30,7 @@ I have 26+ years in IT, including 6+ years focused on cloud infrastructure and D
 <p align="left"> <b>
 
 
-<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Microsoft_Badge/blob/main/dp-700.webp?raw=true" alt="msdp-700" width="251" height="267"/> </a>
+<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Microsoft_Badge/blob/main/FabricAnalyticsEngineer.png?raw=true" alt="msdp-700" width="251" height="267"/> </a>
 <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Microsoft_Badge/blob/main/PowerBiAnalyst.webp?raw=true" alt="mspl-300" width="251" height="267"/> </a>
 <a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Microsoft_Badge/blob/main/Microsoft%20Certified%20Azure%20Fundamentals.png?raw=true" alt="msaz-900" width="251" height="267"/> </a>
 
