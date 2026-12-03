@@ -3,7 +3,7 @@
 **Engineering Specialist at Canada Life · Cloud & DevOps Engineer**  
 Based in London, Ontario, Canada 🇨🇦 · Originally from Brazil 🇧🇷
 
-I have 17+ years in IT, including 6+ years focused on cloud infrastructure and DevOps. At Canada Life, I work on Azure Virtual Desktop (AVD), endpoint management, security compliance, and operational reporting. My broader experience spans Azure, AWS, Google Cloud, and Oracle Cloud Infrastructure.
+I have 26+ years in IT, including 6+ years focused on cloud infrastructure and DevOps. At Canada Life, I work on Azure Virtual Desktop (AVD), endpoint management, security compliance, and operational reporting. My broader experience spans Azure, AWS, Google Cloud, and Oracle Cloud Infrastructure.
 
 [LinkedIn](https://linkedin.com/in/girobh) · [Medium](https://medium.com/@girobh) · [Email](mailto:girobh@gmail.com)
 
@@ -24,12 +24,59 @@ I have 17+ years in IT, including 6+ years focused on cloud infrastructure and D
 | Observability and analytics | Azure Resource Graph, Azure Monitor, Log Analytics, KQL, Power BI, DAX, CloudWatch, Google Cloud Monitoring, Prometheus, Grafana |
 | Application development | React, TypeScript, Node.js, Python |
 
-## Public project repositories
-
-[Azure Projects](https://github.com/girobh/Azure-Projects) · [AWS Projects](https://github.com/girobh/AWS-Projects) · [Google Cloud Projects](https://github.com/girobh/GCP-Projects) · [OCI Projects](https://github.com/girobh/OCI-Projects)
-
 ## Certifications
 
-- **Microsoft Certified: Power BI Data Analyst Associate (PL-300)** · November 2026
-- [Microsoft Certified: Azure Fundamentals](https://github.com/girobh/Microsoft_Badge/blob/main/Microsoft%20Certified%20Azure%20Fundamentals.png?raw=true)
-- [Oracle Cloud and database credentials](https://github.com/girobh/Oracle_Badge) covering architecture, multicloud, cloud operations, security, DevOps, and database services
+<h3 align="left">Microsoft:</h3>
+<p align="left"> <b>
+
+
+<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Microsoft_Badge/blob/main/FabricAnalyticsEngineer.png?raw=true" alt="msdp-700" width="251" height="267"/> </a>
+<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Microsoft_Badge/blob/main/PowerBiAnalyst.webp?raw=true" alt="mspl-300" width="251" height="267"/> </a>
+<a href="https://azure.microsoft.com/en-in/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Microsoft_Badge/blob/main/Microsoft%20Certified%20Azure%20Fundamentals.png?raw=true" alt="msaz-900" width="251" height="267"/> </a>
+
+<h3 align="left">Oracle:</h3>
+<p align="left"> <b>
+  
+* Foundations Associate
+
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202025%20Foundations%20Associate.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202023%20Certified%20Foundations%20Associate.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%20Foundations%202021%20Certified%20Associate.png?raw=true" alt="oci" width="251" height="267"/> </a>
+
+* Associate
+
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202025%20Architect%20Associate.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202023%20Multicloud%20Architect%20Associate.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202023%20Certified%20Architect%20Associate.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202021%20Certified%20Architect%20Associate.png?raw=true" alt="oci" width="251" height="267"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202021%20Certified%20Cloud%20Operations%20Associate.png?raw=true" alt="oci" width="251" height="267"/> </a>
+
+
+* Professional
+
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202023%20Security%20Professional.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202023%20Certified%20DevOps%20Professional.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202023%20Architect%20Professional.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Infrastructure%202021%20Certified%20Architect%20Professional.png?raw=true" alt="oci"/> </a>
+
+<h3 align="left">Oracle Cloud Database Management:</h3>
+<p align="left"> <b>
+
+* Associate
+
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Data%20Platform%202025%20Foundations%20Associate.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Data%20Management%202023%20Foundations%20Associate.png?raw=true" alt="oci" width="251" height="267"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Data%20Management%202022%20Foundations%20Certified%20Associate.png?raw=true" alt="oci"/> </a>
+
+* Specialist
+
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Database%20Services%202021%20Certified%20Specialist.png?raw=true" alt="oci" width="251" height="267"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Autonomous%20Database%20Cloud%202021%20Certified%20Specialist.png?raw=true" alt="oci"/> </a>
+
+* Professional
+
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Cloud%20Database%202023%20Migration%20and%20Integration%20Certified%20Professional.png?raw=true  " alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Autonomous%20Database%20Cloud%202023%20Professional.png?raw=true" alt="oci"/> </a>
+<a href="https://www.oracle.com/ca-en/cloud/" target="_blank" rel="noreferrer"> <img src="https://github.com/girobh/Oracle_Badge/blob/main/Oracle%20Base%20Database%20Services%202023%20Certified%20Professional.png?raw=true" alt="oci"/> </a>
+
+</b>
